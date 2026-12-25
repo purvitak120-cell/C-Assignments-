@@ -2,7 +2,7 @@
 
 **Purvi Tak** · BCA 1st Semester · Dezyne École College
 
-🔗 **Live Website:** [View Assignments](https://purvitak120-cell.github.io/C-Assignments/#)
+🔗 **Live Website:** [View Assignments](https://purvitak120-cell.github.io/C-Assignments-/#)
 
 ## About
 
