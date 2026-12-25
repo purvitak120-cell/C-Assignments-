@@ -1,0 +1,6 @@
+Enter a String --Purvi
+
+
+Series of String is --
+
+P Pu Pur Purv Purvi u rv urvi urvi r rv rvi v vi i
